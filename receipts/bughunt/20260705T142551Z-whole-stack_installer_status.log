@@ -1,0 +1,15 @@
+[96m
+=== Kritical SCX — Stack Status ===[39m
+  ✅  node   v24.15.0
+  ✅  python Python 3.14.0
+  ✅  code-insiders
+  ✅  litellm venv
+  ✅ litellm installed  
+  ❌  Kritical.SCXCodex.exe
+  ❌  Kritical.SCXCodex build receipt
+  ✅  Plugin Control Panel extension
+  ✅  LiteLLM proxy :4180
+  ✅  emergency escape
+[92m
+  SEE IT WORKING:  pwsh "C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\litellm\Test-KritScxRouting.ps1"[39m
+[93m  KILL SWITCH:     pwsh Install-KriticalSCX.ps1 -Mode Uninstall   ·  emergency: C:\KriticalSCX\safety\Restore-WorkingClaude.ps1[39m

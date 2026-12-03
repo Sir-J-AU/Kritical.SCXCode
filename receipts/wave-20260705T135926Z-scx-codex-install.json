@@ -1,0 +1,11 @@
+{
+  "wave": ".5231",
+  "utc": "20260705T135926Z",
+  "component": "Kritical.SCXCodex",
+  "mode": "Install",
+  "shimHealthy": true,
+  "scxcodex": "C:\\Users\\joshl\\AppData\\Local\\Kritical\\bin\\scxcodex.cmd",
+  "kcodex": "C:\\Users\\joshl\\AppData\\Local\\Kritical\\bin\\kcodex.cmd",
+  "binOnPath": true,
+  "scxKey": true
+}

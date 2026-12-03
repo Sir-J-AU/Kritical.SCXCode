@@ -1,0 +1,152 @@
+{
+  "generated_utc": "2026-07-07T23:52:26.4024197Z",
+  "repo": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode",
+  "cli": {
+    "codex": {
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\codex.ps1",
+      "version": "codex-cli 0.142.5"
+    },
+    "claude": {
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\claude.ps1",
+      "version": "2.1.199 (Claude Code)"
+    },
+    "kilo": {
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\kilo.ps1",
+      "version": "7.4.1"
+    },
+    "opencode": {
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\opencode.ps1",
+      "version": "1.17.7"
+    },
+    "aider": {
+      "mode": "uvx-python-3.12",
+      "present": true,
+      "path": "c:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "version": "aider 0.86.2"
+    },
+    "hermes": {
+      "present": false
+    },
+    "node": {
+      "present": true,
+      "path": "C:\\Program Files\\nodejs\\node.exe",
+      "version": "v24.15.0"
+    },
+    "npm": {
+      "present": true,
+      "path": "C:\\Program Files\\nodejs\\npm.ps1",
+      "version": "11.12.1"
+    },
+    "python": {
+      "present": true,
+      "path": "c:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "version": "Python 3.14.0"
+    },
+    "pwsh": {
+      "present": true,
+      "path": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+      "version": "PowerShell 7.5.3"
+    },
+    "git": {
+      "present": true,
+      "path": "C:\\Program Files\\Git\\cmd\\git.exe",
+      "version": "git version 2.54.0.windows.1"
+    }
+  },
+  "env": {
+    "SCX_API_KEY": {
+      "sha256_prefix": "eb71cb12ef63c8fd",
+      "present": true,
+      "length": 39
+    },
+    "OPENROUTER_API_KEY": {
+      "present": false
+    },
+    "MISTRAL_API_KEY": {
+      "present": false
+    },
+    "GOOGLE_API_KEY": {
+      "present": false
+    },
+    "GROQ_API_KEY": {
+      "present": false
+    },
+    "TOGETHER_API_KEY": {
+      "present": false
+    },
+    "FIREWORKS_API_KEY": {
+      "present": false
+    },
+    "DEEPSEEK_API_KEY": {
+      "present": false
+    },
+    "COHERE_API_KEY": {
+      "present": false
+    },
+    "KRIT_FREE_ROUTER_MASTER_KEY": {
+      "present": false
+    }
+  },
+  "endpoints": {
+    "free_router": {
+      "error": "No connection could be made because the target machine actively refused it. (127.0.0.1:4182)",
+      "ok": false
+    },
+    "codex_shim": {
+      "error": "No connection could be made because the target machine actively refused it. (127.0.0.1:4199)",
+      "ok": false
+    },
+    "chunk_server": {
+      "error": "No connection could be made because the target machine actively refused it. (127.0.0.1:4270)",
+      "ok": false
+    }
+  },
+  "vscode_extensions": {
+    "kilo": {
+      "present": false,
+      "reason": "code CLI absent"
+    },
+    "cline": {
+      "present": false,
+      "reason": "code CLI absent"
+    },
+    "continue": {
+      "present": false,
+      "reason": "code CLI absent"
+    }
+  },
+  "manifests": {
+    "free-router\\agent-packs\\kritical-free-router.agent-pack.json": {
+      "present": true,
+      "parses": true
+    },
+    "free-router\\agent-packs\\scx-native.agent-pack.json": {
+      "present": true,
+      "parses": true
+    },
+    "free-router\\agent-packs\\kritical-agentic-mega-pipeline.agent-pack.json": {
+      "present": true,
+      "parses": true
+    },
+    "free-router\\agent-packs\\kritical-mcp-tools.bundle.json": {
+      "present": true,
+      "parses": true
+    },
+    "free-router\\config\\free-agentic-model-catalog.json": {
+      "present": true,
+      "parses": true
+    },
+    "free-router\\config\\free-providers-registry.json": {
+      "present": true,
+      "parses": true
+    }
+  },
+  "sister_supervisors": {
+    "nodejs": true,
+    "powershell": true
+  }
+}

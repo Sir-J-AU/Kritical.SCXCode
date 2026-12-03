@@ -1,0 +1,39 @@
+{
+  "tool": "Install-KritAiCLIs",
+  "utc": "2026-07-07T22:53:44.4421741Z",
+  "mode": "Status",
+  "only": [
+    "kilo",
+    "aider",
+    "codex",
+    "claude",
+    "opencode"
+  ],
+  "results": {
+    "kilo": {
+      "Version": "7.4.1",
+      "Status": "PRESENT",
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\kilo.cmd"
+    },
+    "aider": {
+      "Version": "Installed 109 packages in 2.81s\r",
+      "Status": "PRESENT",
+      "Bin": "c:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe"
+    },
+    "codex": {
+      "Version": "codex-cli 0.142.5",
+      "Status": "PRESENT",
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\codex.cmd"
+    },
+    "claude": {
+      "Version": "2.1.199 (Claude Code)",
+      "Status": "PRESENT",
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\claude.cmd"
+    },
+    "opencode": {
+      "Version": "1.17.7",
+      "Status": "PRESENT",
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\opencode.cmd"
+    }
+  }
+}

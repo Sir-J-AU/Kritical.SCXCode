@@ -1,0 +1,7 @@
+[96m
+===== Kritical SCX Provider Env Isolation =====[39m
+[92m  PASS  no installer/wrapper writes native Anthropic/OpenAI env vars[39m
+[92m  PASS  VS Code installer does not read or print native Anthropic/OpenAI env vars[39m
+[92m  PASS  SCX API key is the only provider key set by VS Code installer[39m
+[92m
+===== 3 passed, 0 failed =====[39m

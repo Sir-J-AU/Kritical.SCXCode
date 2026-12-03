@@ -1,0 +1,13 @@
+
+=== Kritical.SCXCodex Pack — Status ===
+  pack version   : 0.3.0
+  build script   : present C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\codex-wrapper\pack\Build-KriticalSCXCodex.ps1
+  source clone   : present C:\KriticalSCX\codex-upstream
+  package dir    : present C:\KriticalSCX\dist\Kritical.SCXCodex
+  entrypoint     : present C:\KriticalSCX\dist\Kritical.SCXCodex\bin\Kritical.SCXCodex.exe
+  receipt        : present C:\KriticalSCX\dist\Kritical.SCXCodex\.kritical-scxcodex-build.receipt.json
+  stock codex    : untouched
+  provider auth  : native OpenAI/Anthropic/Codex settings unread + unchanged
+
+  REBUILD: pwsh Apply-KriticalCodexPack.ps1 -Mode Heal
+  REMOVE : pwsh Apply-KriticalCodexPack.ps1 -Mode Remove

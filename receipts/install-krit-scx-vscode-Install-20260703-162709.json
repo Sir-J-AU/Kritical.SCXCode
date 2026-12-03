@@ -1,0 +1,14 @@
+{
+  "tool": "Install-KritScxVsCode",
+  "utc": "2026-07-03T06:27:09.1661865Z",
+  "mode": "Install",
+  "path": "Continue",
+  "results": {
+    "SecretRead": "OK: scx-benApiKey-07022026-v001.txt (len=39)",
+    "HKCU_SCX_API_KEY": "ALREADY",
+    "HKCU_ANTHROPIC_BASE_URL": "SET",
+    "HKCU_KRIT_SCX_MODEL_DEFAULT": "SET",
+    "ContinueExt": "SKIP: code CLI not on PATH — install Continue manually then re-run",
+    "ConfigDrop": "OK: created"
+  }
+}

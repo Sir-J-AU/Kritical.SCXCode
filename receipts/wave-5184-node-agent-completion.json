@@ -1,0 +1,50 @@
+{
+  "wave": ".5184",
+  "component": "node-agent (Kritical.NodeJS.SCXCodeAgent)",
+  "event": "MVP completion — scaffold -> production",
+  "author": "Joshua Finley / Kritical Pty Ltd",
+  "summary": "Completed the node-agent daemon per reference/CLAUDE-COWORK-KRITICAL-NODEJS-SCXCODEAGENT.md. All prior TODOs implemented; core logic is dependency-free (Node >= 20 global fetch); only the Fastify HTTP layer carries a runtime dep.",
+  "files_added": [
+    "src/hr27.mjs (SHA256 + 64-bit SimHash + JSONL write-through, exact-dupe skip, KRITICAL_LOGGER_TARGET, ingest-event emitter)",
+    "src/auto-continue.mjs (port of Invoke-KritScxAutoContinue: natural-terminator + adjacent-paragraph SimHash dedup)",
+    "src/tools/web-search.mjs (Brave/Tavily/DuckDuckGo, 501 with operator guidance when no key)",
+    "src/tools/web-fetch.mjs (static fetch + readability-lite; optional Playwright via KRIT_AGENT_USE_PLAYWRIGHT=1)",
+    "src/tools/deep-research.mjs (search -> fetch -> SimHash-dedup -> summarise via autoContinue)",
+    "install/Install-KritScxCodeAgent.ps1 (HR16 Install/Remove/Heal/Status; HR14 runtime mirror; HR17 probe; HR26 receipt; HR29 kill switch)",
+    "test/hr27.test.mjs",
+    "test/auto-continue.test.mjs",
+    "test/health.test.mjs",
+    "test/hr29.test.mjs"
+  ],
+  "files_rewritten": [
+    "src/server.mjs (501 scaffolds replaced with real passthrough + auto-continue + tool endpoints + ingest hooks + buildServer() factory for tests)",
+    "README.md (status: scaffold -> MVP complete)"
+  ],
+  "hard_rules_observed": {
+    "HR14": "node_modules never in OneDrive repo; tests run from %TEMP% mirror; installer builds runtime mirror under %LOCALAPPDATA%",
+    "HR16": "installer exposes Install/Remove/Heal/Status",
+    "HR17": "installer health-probes /health/liveliness before declaring started",
+    "HR21": "4 paired test files, 21/21 assertions green",
+    "HR27": "write-through to documentation/{human,ai}/ with SHA+SimHash, honours KRITICAL_LOGGER_TARGET",
+    "HR28": "mechanism-named identifiers only (autoContinue, naturalTerminator, dedupParagraphs)",
+    "HR29": "additive layer; Remove leaves LiteLLM up unless -CascadeRemove; regression lock test asserts no *_BASE_URL env mutation; kill switch printed on Status + liveliness"
+  },
+  "verification": {
+    "unit_tests": "node --test => tests 21, pass 21, fail 0",
+    "live_smoke_test": {
+      "front_port": 4188,
+      "upstream": "http://127.0.0.1:4180 (real Kritical SCX LiteLLM proxy)",
+      "health_liveliness": "200 ok, scx slot LIVE, kill switch present",
+      "health_readiness": "ready:true, upstream_status:200",
+      "v1_models_passthrough": "13 models returned",
+      "v1_auto_continue": "real SCX round-trip returned 'DAEMON_OK' (turn_count 1)",
+      "admin_kill": "daemon stopped, port 4188 freed",
+      "hr29_regression": "LiteLLM proxy on 4180 STILL healthy (200) after daemon stopped"
+    }
+  },
+  "deferred": [
+    "SQL ingest orchestrator (.5187) — hooks left: tool-calls.jsonl, web-captures.jsonl, ast-parses.jsonl, /v1/ingest/code stub",
+    "tree-sitter AST parsing in /v1/ingest/code (currently hash + regex heuristic)",
+    "Playwright default-on (optional upgrade only, to keep install light per HR14)"
+  ]
+}

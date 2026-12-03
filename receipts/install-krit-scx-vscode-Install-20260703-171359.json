@@ -1,0 +1,16 @@
+{
+  "tool": "Install-KritScxVsCode",
+  "utc": "2026-07-03T07:13:59.9551985Z",
+  "mode": "Install",
+  "path": "Continue",
+  "results": {
+    "SecretRead": "OK: scx-benApiKey-07022026-v001.txt (len=39)",
+    "HKCU_SCX_API_KEY": "ALREADY",
+    "HKCU_ANTHROPIC_BASE_URL": "ALREADY",
+    "HKCU_KRIT_SCX_MODEL_DEFAULT": "ALREADY",
+    "CodeFlavor": "code-insiders",
+    "ContinueExt": "INSTALLED via code-insiders",
+    "SCXCodeVsix": "INSTALLED: SCXCode-0.1.2.vsix via code-insiders",
+    "ConfigDrop": "OK: replaced (backup at C:\\Users\\joshl\\.continue\\config.json.bak.krit-20260703-171359)"
+  }
+}

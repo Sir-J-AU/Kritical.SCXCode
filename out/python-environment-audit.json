@@ -1,0 +1,72 @@
+{
+  "generated_utc": "2026-07-22T11:04:44.8612280Z",
+  "commands": {
+    "python": {
+      "command": "python",
+      "path": "C:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+      "source": "Application",
+      "present": true
+    },
+    "python_version": {
+      "ok": true,
+      "reason": "Fast audit avoids executing python because nested process probes can hang on this machine.",
+      "skipped": true
+    },
+    "python_executable": {
+      "ok": true,
+      "reason": "Fast audit avoids executing python because nested process probes can hang on this machine.",
+      "skipped": true
+    },
+    "py_launcher": {
+      "ok": true,
+      "reason": "Skipped in fast audit.",
+      "skipped": true
+    },
+    "pip_version": {
+      "ok": true,
+      "reason": "Skipped in fast audit.",
+      "skipped": true
+    },
+    "pip_check": {
+      "ok": true,
+      "reason": "Skipped in default audit to avoid long resolver/import hangs; run python -m pip check manually for deep diagnostics.",
+      "skipped": true
+    },
+    "site_user_base": {
+      "ok": true,
+      "reason": "Skipped in fast audit.",
+      "skipped": true
+    },
+    "uv": {
+      "command": "uv",
+      "path": "C:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uv.exe",
+      "source": "Application",
+      "present": true
+    },
+    "uvx": {
+      "command": "uvx",
+      "path": "C:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "source": "Application",
+      "present": true
+    },
+    "uv_version": {
+      "ok": true,
+      "reason": "Skipped in fast audit.",
+      "skipped": true
+    },
+    "uvx_aider": {
+      "ok": true,
+      "reason": "Aider is proven by Install-KritAiCLIs and Invoke-KritCodingTool through uvx-managed Python 3.12.",
+      "skipped": true
+    }
+  },
+  "env": {
+    "PATH": "C:\\Program Files\\PowerShell\\7;C:\\Users\\joshl\\bin;C:\\Program Files\\Git\\clangarm64\\bin;C:\\Program Files\\Git\\usr\\local\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\clangarm64\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Users\\joshl\\bin;C:\\Program Files\\Microsoft SDKs\\Azure\\CLI2\\wbin;C:\\Program Files\\PowerShell\\7;C:\\Program Files (x86)\\oh-my-posh\\bin;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Windows\\System32\\OpenSSH;C:\\Program Files\\Microsoft SQL Server\\150\\Tools\\Binn;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn;C:\\ProgramData\\chocolatey\\bin;C:\\program files\\wget;C:\\Program Files\\Tailscale;C:\\Program Files\\PowerShell\\7;C:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64;C:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\PowerAppsCLI;C:\\Users\\joshl\\AppData\\Local\\Programs\\oh-my-posh\\bin;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\joshl\\AppData\\Local\\Programs\\Microsoft VS Code Insiders\\bin;C:\\Users\\joshl\\.dotnet\\tools;C:\\Users\\joshl\\.lmstudio\\bin;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Packages\\junegunn.fzf_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\\Program Files (x86)\\Nmap;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Packages\\MscrmTools.XrmToolBox_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Packages\\ajeetdsouza.zoxide_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Microsoft.Sysinternals.Suite_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Microsoft.AIShell_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Packages\\cURL.cURL_Microsoft.Winget.Source_8wekyb3d8bbwe\\curl-8.16.0_1-win64a-mingw\\bin;C:\\Program Files\\Markdown Monster;C:\\Users\\joshl\\AppData\\Local\\Python\\bin;C:\\Program Files\\PostgreSQL\\17\\bin;C:\\Sysinternals;C:\\Program Files (x86)\\Microsoft SQL Server\\170\\Tools\\Binn;C:\\Program Files\\Microsoft SQL Server\\170\\Tools\\Binn;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\180\\Tools\\Binn;C:\\Program Files\\Microsoft SQL Server\\170\\DTS\\Binn;C:\\Program Files\\OpenFrame\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0;C:\\WINDOWS\\System32\\OpenSSH;C:\\Program Files\\PowerShell\\7-preview\\preview;C:\\Program Files\\dotnet;C:\\Program Files\\nodejs;C:\\Program Files\\Redis;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit;C:\\Program Files\\Git\\cmd;C:\\Program Files\\PuTTY;C:\\Program Files\\GitHub CLI;C:\\Program Files\\Amazon\\AWSCLIV2;C:\\Users\\joshl\\AppData\\Local\\Programs\\Python\\Launcher;C:\\Users\\joshl\\AppData\\Local\\Programs\\Python\\Python312-arm64\\Scripts;C:\\Users\\joshl\\AppData\\Local\\Programs\\Python\\Python312-arm64;C:\\Users\\joshl\\.cargo\\bin;C:\\Users\\joshl\\bin;C:\\Program Files\\Git\\clangarm64\\bin;C:\\Program Files\\Git\\usr\\local\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\clangarm64\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Users\\joshl\\bin;C:\\program files\\wget;C:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64;C:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts;C:\\Program Files\\Git\\usr\\bin\\vendor_perl;C:\\Program Files\\Git\\usr\\bin\\core_perl;C:\\Users\\joshl\\AppData\\Local\\Microsoft\\WinGet\\Packages\\oschwartz10612.Poppler_Microsoft.Winget.Source_8wekyb3d8bbwe\\poppler-25.07.0\\Library\\bin;C:\\Users\\joshl\\AppData\\Roaming\\npm;C:\\Users\\joshl\\AppData\\Roaming\\Python\\Python314\\Scripts;C:\\KriticalSCX\\bin;C:\\Users\\joshl\\AppData\\Local\\Kritical\\bin;C:\\Users\\joshl\\AppData\\Local\\Programs\\Python\\Python313-arm64;C:\\Users\\joshl\\AppData\\Local\\Programs\\Python\\Python312-arm64;C:\\Program Files\\nodejs;C:\\Program Files\\Python313-arm64;C:\\Program Files\\Git\\usr\\bin\\vendor_perl;C:\\Program Files\\Git\\usr\\bin\\core_perl",
+    "PYTHONPATH": null,
+    "VIRTUAL_ENV": null
+  },
+  "package_checks": {
+    "note": "Deep package inspection skipped by default; run python -m pip show <package> manually when needed."
+  },
+  "conclusions": []
+}

@@ -1,0 +1,47 @@
+[96m
+===== Kritical SCX — Regression Self-Test =====[39m
+[97m
+[1] Manifest integrity[39m
+[92m  PASS  core contains claude-code + scxcode + control-panel (never disabled)[39m
+[92m  PASS  no installed extension is unmapped (regression guard)[39m
+[92m  PASS  every preset references only real stacks[39m
+[97m
+[2] Launcher presets resolve[39m
+[92m  PASS  preset 'min' dry-run[39m
+[92m  PASS  preset 'bc' dry-run[39m
+[92m  PASS  preset 'shop' dry-run[39m
+[92m  PASS  preset 'full' dry-run[39m
+[97m
+[3] Both plugins installed[39m
+[92m  PASS  kritical.scxcode installed[39m
+[92m  PASS  plugin control panel installed[39m
+[97m
+[4] Model catalogue[39m
+[96mSCX models: 13  [source: cache(live:proxy)][39m
+[92m  PASS  Get-KritScxModels returns >=13[39m
+[97m
+[5] Codex pack + safety present[39m
+[92m  PASS  scxcodex shim exists[39m
+[92m  PASS  kcodex shim exists[39m
+[92m  PASS  emergency escape script exists[39m
+[92m  PASS  wrapper enforces SCX-only (no openai model override)[39m
+[97m
+[6] PowerShell + JS syntax across the stack[39m
+[92m  PASS  all .ps1 parse (49 files)[39m
+[92m  PASS  all .js/.mjs parse (3 files)[39m
+[97m
+[7] Live routing (SCX)[39m
+[92m  PASS  proxy healthy[39m
+[92m  PASS  canary -> scx-coder responds[39m
+[97m
+[8] Claude/OpenAI/Google left alone (HR29)[39m
+[92m  PASS  native Anthropic/OpenAI env is uninspected by SCX self-test[39m
+[92m  PASS  stock codex auth is native[39m
+[97m
+[9] Storage + Lens (own DB)[39m
+[92m  PASS  store DB 'KriticalSCXCodeStore' reachable[39m
+[92m  PASS  core tables present (decision_log, context_shard, blob_store, sessions)[39m
+[92m  PASS  SHA-dedup + DECOMPRESS view work (roundtrip)[39m
+[92m  PASS  Lens catalog ingested (>=1 row)[39m
+[92m
+===== 24 passed, 0 failed =====[39m

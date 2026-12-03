@@ -1,0 +1,143 @@
+[
+  {
+    "tool": "codex",
+    "display_name": "OpenAI Codex CLI",
+    "command": "codex",
+    "present": true,
+    "version_ok": true,
+    "help_ok": false,
+    "version": {
+      "ok": true,
+      "command": "codex",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\codex.ps1",
+      "exit_code": 0,
+      "stdout_preview": "codex-cli 0.142.5\n",
+      "stderr_preview": ""
+    },
+    "help": {
+      "ok": false,
+      "command": "codex",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\codex.ps1",
+      "timeout": true,
+      "error": "timeout after 20 sec"
+    }
+  },
+  {
+    "tool": "claude",
+    "display_name": "Anthropic Claude Code CLI",
+    "command": "claude",
+    "present": true,
+    "version_ok": true,
+    "help_ok": false,
+    "version": {
+      "ok": true,
+      "command": "claude",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\claude.ps1",
+      "exit_code": 0,
+      "stdout_preview": "2.1.199 (Claude Code)\n",
+      "stderr_preview": ""
+    },
+    "help": {
+      "ok": false,
+      "command": "claude",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\claude.ps1",
+      "timeout": true,
+      "error": "timeout after 20 sec"
+    }
+  },
+  {
+    "tool": "aider",
+    "display_name": "Aider",
+    "command": "uvx",
+    "present": true,
+    "version_ok": true,
+    "help_ok": false,
+    "version": {
+      "ok": true,
+      "command": "uvx",
+      "present": true,
+      "path": "c:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "exit_code": 0,
+      "stdout_preview": "aider 0.86.2\r\n",
+      "stderr_preview": ""
+    },
+    "help": {
+      "ok": false,
+      "command": "uvx",
+      "present": true,
+      "path": "c:\\Users\\joshl\\AppData\\Local\\Python\\pythoncore-3.14-64\\Scripts\\uvx.exe",
+      "timeout": true,
+      "error": "timeout after 20 sec"
+    }
+  },
+  {
+    "tool": "opencode",
+    "display_name": "OpenCode CLI",
+    "command": "opencode",
+    "present": true,
+    "version_ok": true,
+    "help_ok": true,
+    "version": {
+      "ok": true,
+      "command": "opencode",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\opencode.ps1",
+      "exit_code": 0,
+      "stdout_preview": "1.17.7\n",
+      "stderr_preview": ""
+    },
+    "help": {
+      "ok": true,
+      "command": "opencode",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\opencode.ps1",
+      "exit_code": 0,
+      "stdout_preview": "",
+      "stderr_preview": "⠀                                ▄     \r\n█▀▀█ █▀▀█ █▀▀█ █▀▀▄ █▀▀▀ █▀▀█ █▀▀█ █▀▀█\r\n█  █ █  █ █▀▀▀ █  █ █    █  █ █  █ █▀▀▀\r\n▀▀▀▀ █▀▀▀ ▀▀▀▀ ▀  ▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀ ▀▀▀▀\r\n\r\nCommands:\n  opencode completion          generate shell completion script\n  opencode acp                 start ACP (Agent Client Protocol) server\n  opencode mcp                 manage MCP (Model Context Protocol) servers\n  opencode [project]           start opencode tui                                          [default]\n  opencode attach <url>        attach to a running opencode server\n  opencode run [message..]     run opencode with a message\n  opencode debug               debugging and troubleshooting tools\n  opencode providers           manage AI providers and credentials                   [aliases: auth]\n  opencode agent               manage agents\n  opencode upgrade [target]    upgrade opencode to the latest or a specific version\n  opencode uninstall           uninstall opencode and remove all related files\n  opencode"
+    }
+  },
+  {
+    "tool": "kilo",
+    "display_name": "Kilo Code CLI",
+    "command": "kilo",
+    "present": true,
+    "version_ok": true,
+    "help_ok": false,
+    "version": {
+      "ok": true,
+      "command": "kilo",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\kilo.ps1",
+      "exit_code": 0,
+      "stdout_preview": "7.4.1\n",
+      "stderr_preview": ""
+    },
+    "help": {
+      "ok": false,
+      "command": "kilo",
+      "present": true,
+      "path": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\kilo.ps1",
+      "timeout": true,
+      "error": "timeout after 20 sec"
+    }
+  },
+  {
+    "tool": "hermes",
+    "display_name": "Hermes Agent",
+    "command": "hermes",
+    "present": false,
+    "version_ok": false,
+    "help_ok": false,
+    "version": {
+      "ok": false,
+      "command": "hermes",
+      "present": false,
+      "error": "not found on PATH"
+    },
+    "help": null
+  }
+]

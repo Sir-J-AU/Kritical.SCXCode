@@ -1,0 +1,12 @@
+pack healthy — nothing to heal
+
+=== Kritical Codex Pack — Status ===
+  pack version   : 0.1.0
+  wrapper        : present C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\codex-wrapper\kritical-codex.ps1
+  shim kcodex    : installed C:\KriticalSCX\bin\kcodex.cmd
+  bin on PATH    : yes
+  stock codex    : codex-cli 0.142.5  (C:\Users\joshl\AppData\Roaming\npm\codex.ps1)
+  source clone   : present C:\KriticalSCX\codex-upstream
+  LiteLLM :4180  : running
+
+  KILL SWITCH: pwsh Apply-KriticalCodexPack.ps1 -Mode Remove   (or emergency: C:\KriticalSCX\safety\Restore-WorkingClaude.ps1)

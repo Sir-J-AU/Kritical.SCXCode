@@ -1,0 +1,13 @@
+[96mMuxing 'Summarise the SCX installer, Codex wrapper, and mux state; list likely defects.' across 1 shards @ concurrency 4 (session C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\docs\ARCHITECTURE.md)[39m
+[92m  1 shard summaries in 266ms[39m
+[91m  context_shard INGEST FAILED — ('42000', "[42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]String or binary data would be truncated in table 'KriticalSCXCodeStore.dbo.context_shard', column 'session_id'. Truncated value: 'C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCo'. (2628) (SQLExecDirectW); [42000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]The statement has been terminated. (3621)")[39m
+[33;1mWARNING: SHARD PERSISTENCE FAILED — context_shard NOT updated for session C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\docs\ARCHITECTURE.md[0m
+[96m
+===== SYNTHESISED ANSWER (session C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\docs\ARCHITECTURE.md, 4x over 1 shards) =====[39m
+(synthesis failed: Response status code does not indicate success: 400 (Bad Request).)
+[90m
+(shard rows persisted to KriticalSCXCodeStore.dbo.context_shard; query: SELECT source_ref,token_count FROM dbo.context_shard WHERE session_id='C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\docs\ARCHITECTURE.md')[39m
+
+[32;1mSessionId                                                                              [0m[32;1m Shards[0m[32;1m Answer[0m
+[32;1m---------                                                                              [0m [32;1m------[0m [32;1m------[0m
+C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\docs\ARCHITECTURE.md      1 (synthesis failed: Response …

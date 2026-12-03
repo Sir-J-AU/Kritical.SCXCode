@@ -1,0 +1,13 @@
+[96m
+===== Kritical SCXCode VSIX Package Test =====[39m
+[92m  PASS  latest VSIX exists[39m
+[90m  VSIX  C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode\src\SCXCode-0.1.27.vsix[39m
+[92m  PASS  embedded package.json exists and parses[39m
+[92m  PASS  extension id is kritical.scxcode[39m
+[92m  PASS  VSIX version matches source package.json[39m
+[92m  PASS  runtime bundle out/extension.js present[39m
+[92m  PASS  Kritical icon assets present[39m
+[92m  PASS  commands include SCX Codex launcher[39m
+[92m  PASS  no packaged Kritical.SCXClaude.Code extension id[39m
+[92m
+===== 8 passed, 0 failed =====[39m

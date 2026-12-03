@@ -1,0 +1,91 @@
+[SWEEP] C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCXCode: 44 code files -> deepseek-v3.1 @ concurrency 8
+  ok .github\workflows\ci.yml                          2010ms  bugs:0 (high:0)
+  ok codex-wrapper\Get-KritLatestAltool.ps1            2489ms  bugs:0 (high:0)
+  ok codex-wrapper\Set-KritMcp.ps1                     1939ms  bugs:2 (high:0)
+  ok codex-wrapper\kritical-codex.ps1                  2553ms  bugs:3 (high:1)
+  ok codex-wrapper\pack\Apply-KriticalCodexPack.ps1    3314ms  bugs:3 (high:0)
+  ok codex-wrapper\pack\Update-Codex.ps1               2176ms  bugs:2 (high:0)
+  ok d365\Publish-KritD365SalesApp.ps1                 2385ms  bugs:3 (high:0)
+  ok install\Backfill-KritSession-5182-5183.ps1        2970ms  bugs:0 (high:0)
+  ok install\Export-KritScxStore.ps1                   2015ms  bugs:3 (high:0)
+  ok install\Install-KritAiCLIs.ps1                    2066ms  bugs:2 (high:0)
+  ok install\Install-KritScxVsCode.ps1                 3495ms  bugs:5 (high:1)
+  ok install\Install-KriticalSCX.ps1                   1814ms  bugs:4 (high:1)
+  ok install\Install-KriticalSCXStore.ps1              2049ms  bugs:3 (high:0)
+  ok install\Invoke-KritScxLensFull.ps1                2193ms  bugs:4 (high:1)
+  ok install\Invoke-KritScxLensIngest.ps1              1955ms  bugs:4 (high:2)
+  ok install\Save-KritScxSourcesRecursively.ps1        2618ms  bugs:3 (high:0)
+  ok install\lens_ingest.py                            1612ms  bugs:3 (high:0)
+  ok install\store_verify.py                           2053ms  bugs:2 (high:0)
+  ok lens\Invoke-KritLensBrainBugHunt.py               2987ms  bugs:5 (high:2)
+  ok lens\Invoke-KritLensRepoSweep.py                  4729ms  bugs:5 (high:2)
+  ok litellm\Install-KritScxLiteLLM.ps1                2667ms  bugs:4 (high:0)
+  ok litellm\Manage-KritScxProxy.ps1                   2508ms  bugs:4 (high:0)
+  ok litellm\Test-KritScxRouting.ps1                   1621ms  bugs:2 (high:0)
+  ok litellm\kritical-scx-traditional.config.yaml      2185ms  bugs:0 (high:0)
+  ok litellm\kritical-scx.config.yaml                  2238ms  bugs:0 (high:0)
+  ok litellm\kritical_scx_logger.py                    2379ms  bugs:3 (high:0)
+  ok models\Get-KritScxModels.ps1                      2082ms  bugs:3 (high:0)
+  ok mux\Invoke-KritScxComplete.ps1                    2440ms  bugs:2 (high:0)
+  ok mux\Invoke-KritScxMux.ps1                         2997ms  bugs:4 (high:0)
+  ok mux\mux_shards_ingest.py                          1873ms  bugs:3 (high:0)
+  ! ps-module\KritOneDrive.psm1: Expecting ',' delimiter: line 1 column 937 (char 936)
+  ! ps-module\KritSsh.psm1: 'NoneType' object has no attribute 'strip'
+  ! ps-module\KritTailscale.psm1: 'NoneType' object has no attribute 'strip'
+  ! ps-module\Kritical.PS.SCXCode.AutoContinue.psm1: 'NoneType' object has no attribute 'strip'
+  ! ps-module\Kritical.PS.SCXCode.psm1: 'NoneType' object has no attribute 'strip'
+  ! ps-module\KriticalDecisionLogger.psm1: 'NoneType' object has no attribute 'strip'
+  ! src\extension.ts: 'NoneType' object has no attribute 'strip'
+  ! store-mcp\kritical_store_mcp.py: 'NoneType' object has no attribute 'strip'
+  ! tests\Invoke-KritScxSelfTest.ps1: 'NoneType' object has no attribute 'strip'
+  ! tests\Test-KritScxAutoContinue.ps1: 'NoneType' object has no attribute 'strip'
+  ! tests\Test-KritScxMux.ps1: 'NoneType' object has no attribute 'strip'
+  ok tests\Test-KritScxStoreFidelity.ps1               2889ms  bugs:2 (high:0)
+  ! tests\Test-KritScxWave5184.ps1: 'NoneType' object has no attribute 'strip'
+  ! tests\Test-KriticalDecisionLogger.ps1: 'NoneType' object has no attribute 'strip'
+
+===== REPO SWEEP COMPLETE =====
+  files audited OK: 31 / 44  (failed: 13)
+  total findings: 83
+  HIGH-severity findings: 10 (verify these first):
+    [HIGH] codex-wrapper\kritical-codex.ps1 @ Lines 180-183: Hardcoded API key 'sk-kritical-scx-local' exposed in source code - violates secret handling policies and SCX security re
+    [HIGH] install\Install-KritScxVsCode.ps1 @ Line 47: $SecretsDir = 'C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github-SecretsOutsideOfGitRepos': Hardcoded user-specific path that will fail for any user other than 'joshl', breaking portability
+    [HIGH] install\Install-KriticalSCX.ps1 @ irm https://kritical.au/scx/install.ps1 | iex: Remote script execution without validation exposes to MITM attacks and arbitrary code execution
+    [HIGH] install\Invoke-KritScxLensFull.ps1 @ $GH = "C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github": Hardcoded absolute path with specific username makes script non-portable and will fail for other users
+    [HIGH] install\Invoke-KritScxLensIngest.ps1 @ $Root path: Hardcoded absolute path contains user-specific directory (C:\Users\joshl\OneDrive - Kritical Pty Ltd\Github\Kritical.SCX
+    [HIGH] install\Invoke-KritScxLensIngest.ps1 @ $miner path: Hardcoded absolute path to module contains user-specific directory that will fail for other users
+    [HIGH] lens\Invoke-KritLensBrainBugHunt.py @ src = open(target, encoding="utf-8-sig").read(): File handle not closed properly, potential resource leak
+    [HIGH] lens\Invoke-KritLensBrainBugHunt.py @ req = urllib.request.Request(PROXY, data=body, headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"}): Hardcoded API key 'sk-kritical-scx-local' in source code
+    [HIGH] lens\Invoke-KritLensRepoSweep.py @ KEY = "sk-kritical-scx-local": Hardcoded API key in source code (security risk)
+    [HIGH] lens\Invoke-KritLensRepoSweep.py @ with urllib.request.urlopen(req, timeout=150) as r:: No retry mechanism or proper error handling for HTTP requests, potential for incomplete audits
+    [MED ] codex-wrapper\Set-KritMcp.ps1 @ $lines = $lines[0..$start] + "enabled = $want" + $lines[($start+1)..($lines.Count-1)]: Array concatenation with + operator creates a new array and can cause performance issues with large files. Should use Ar
+    [MED ] codex-wrapper\kritical-codex.ps1 @ Lines 180-183: Setting OPENAI_API_KEY to hardcoded value when using local proxy, but not restoring original value in finally block - po
+    [MED ] codex-wrapper\pack\Apply-KriticalCodexPack.ps1 @ $cur = [Environment]::GetEnvironmentVariable('PATH','User'): Potential PATH corruption when removing binDir - doesn't handle empty PATH or trailing semicolons properly, could result
+    [MED ] codex-wrapper\pack\Update-Codex.ps1 @ npm install -g "$pkg@$($before -replace '[^0-9\.]','')": Rollback version sanitization may produce invalid version strings by removing non-numeric characters, potentially causin
+    [MED ] d365\Publish-KritD365SalesApp.ps1 @ $bodyParts += [System.Text.Encoding]::UTF8.GetString($fileBytes): Binary file content incorrectly converted to UTF-8 string which may corrupt the .app file during API upload
+    [MED ] d365\Publish-KritD365SalesApp.ps1 @ $body = $bodyParts -join "": Multipart form data construction manually concatenates strings which may cause encoding issues and boundary format error
+    [MED ] install\Export-KritScxStore.ps1 @ & $venvPy "$PSScriptRoot\store_verify.py": Potential command injection if $venvPy or $PSScriptRoot contain malicious values, though risk is limited in this context
+    [MED ] install\Export-KritScxStore.ps1 @ $rows = sqlcmd -S $Server -d $DbName -E -h -1 -W -Q "SELECT COUNT(*) FROM dbo.$($t.tbl);" 2>&1 | Select-Object -First 1: SQL injection vulnerability if $t.tbl contains user-controlled input, though tables are hardcoded in this script
+    [MED ] install\Install-KritAiCLIs.ps1 @ Install-OneCLI function: TestCmd execution may fail if binary requires interactive input or has different version command format, causing version
+    [MED ] install\Install-KritScxVsCode.ps1 @ Line 51: $script:RepoRoot = (Resolve-Path (Join-Path $PSScriptRoot '..')).Path: Assumes script is located exactly one level below repo root, may fail with incorrect directory structure
+    [MED ] install\Install-KritScxVsCode.ps1 @ Line 58: $files = Get-ChildItem -LiteralPath $SecretsDir -Filter 'scx-benApiKey-*.txt' -ErrorAction SilentlyContinue: SilentlyContinue may mask critical errors like permission denied or invalid path
+    [MED ] install\Install-KritScxVsCode.ps1 @ Line 119: $codeExe = $c; break: Uses hardcoded Windows paths that won't work on macOS/Linux, limiting cross-platform compatibility
+    [MED ] install\Install-KriticalSCX.ps1 @ $ErrorActionPreference='Continue': Continuing on errors may mask critical failures during installation process
+    [MED ] install\Install-KriticalSCX.ps1 @ & $pack -Mode Install | Out-Null: Suppressing output from external scripts hides potential errors and debugging information
+    [MED ] install\Install-KriticalSCXStore.ps1 @ sqlcmd -S $Server -d $database -E -b -h -1 -W -Q $q 2>&1: Potential SQL injection vulnerability - $q parameter is passed directly to sqlcmd without sanitization
+    [MED ] install\Install-KriticalSCXStore.ps1 @ $schema = @"..."@: Database name ($DbName) is directly interpolated into SQL schema without proper escaping, creating SQL injection risk
+    [MED ] install\Invoke-KritScxLensFull.ps1 @ $venvPy = 'C:\KriticalSCX\venv-litellm-test\Scripts\python.exe': Hardcoded Python executable path makes script non-portable and dependent on specific environment setup
+    [MED ] install\Invoke-KritScxLensFull.ps1 @ sqlcmd -S $Server -d $DbName -E -b -Q $schema 2>&1 | Out-Null: Silencing sqlcmd errors could hide critical database connection or schema creation failures
+    [MED ] install\Invoke-KritScxLensIngest.ps1 @ sqlcmd execution: Direct execution of sqlcmd without proper error handling - potential SQL injection if $Table contains malicious content
+    [MED ] install\Save-KritScxSourcesRecursively.ps1 @ $archive = Join-Path (Split-Path -Parent $OutputRoot) ("_ARCHIVED-sources-" + (Get-Date -Format 'yyyyMMdd-HHmmss')): Potential path collision if OutputRoot is at filesystem root (Split-Path -Parent returns $null), causing Join-Path failu
+    [MED ] install\Save-KritScxSourcesRecursively.ps1 @ $page = Get-PageViaHttp -Url $url: No timeout or retry mechanism for HTTP requests; transient network failures may prematurely halt crawling without recove
+    [MED ] install\lens_ingest.py @ open(path, "r", encoding="utf-8", errors="replace").read(): File handle not explicitly closed, potential resource leak
+    [MED ] install\lens_ingest.py @ cn.close(): Database connection not closed in exception path, potential resource leak
+    [MED ] install\store_verify.py @ content.encode("utf-8", "replace"): Using 'replace' error handling may mask encoding issues and produce different content than original, leading to false ha
+    [MED ] install\store_verify.py @ CAST(DECOMPRESS({col}) AS NVARCHAR(MAX)): NVARCHAR conversion may alter content encoding/format compared to original UTF-8 bytes used for hashing during ingest
+    [MED ] lens\Invoke-KritLensBrainBugHunt.py @ if 2 <= len(body) <= 400:: Arbitrary line count limits may exclude valid functions or include incomplete ones
+    [MED ] lens\Invoke-KritLensBrainBugHunt.py @ parsed = json.loads(mjson.group(0)) if mjson else {"purpose":"(unparseable)","identifiers_used":[],"bugs":[],"concerns":["model returned non-JSON"]}: No error handling for JSON parsing failures from regex extraction
+    [MED ] lens\Invoke-KritLensRepoSweep.py @ cur.execute("SELECT COUNT(*) FROM dbo.lens_artifact WHERE content_sha256=?"): SQL queries vulnerable to injection if parameters are not properly sanitized (though parameters are used, ensure all inp
+    [MED ] lens\Invoke-KritLensRepoSweep.py @ open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "_repo-sweep-findings.json"), "w", encoding="utf-8").write(...): File handle not explicitly closed, potential resource leak
+    [MED ] litellm\Install-KritScxLiteLLM.ps1 @ Start-Process with litellm command: Process started without proper error handling - if litellm fails to start or crashes immediately, the script will still 
+  findings -> lens/_repo-sweep-findings.json

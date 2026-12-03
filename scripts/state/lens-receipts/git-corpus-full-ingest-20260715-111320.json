@@ -1,0 +1,37 @@
+{
+  "tool": "Invoke-KritLensGitCorpusFullIngest",
+  "wave": "WAVE-5148-FULL-CORPUS-INGEST",
+  "utc": "2026-07-15T11:13:20.4321862Z",
+  "newVersionRows": 3,
+  "newBlobs": 2,
+  "totals": {
+    "distinctLanguages": 20,
+    "distinctPaths": 135434,
+    "distinctCommits": 7420,
+    "distinctBlobs": 78001,
+    "distinctWaveTags": 1433,
+    "versionRows": 367628
+  },
+  "languageBreakdown": {
+    "YAML": 192,
+    "AL": 18263,
+    "Log": 235,
+    "TypeScript": 27,
+    "Markdown": 27836,
+    "JSON": 105957,
+    "JavaScript": 8462,
+    "Other": 11515,
+    "Liquid": 30944,
+    "HTML": 3145,
+    "Python": 127,
+    "TOML": 34,
+    "XML": 99,
+    "CSS": 13219,
+    "CSV": 5901,
+    "PowerShell": 139384,
+    "Shell": 22,
+    "Text": 1715,
+    "JSONL": 391,
+    "SQL": 160
+  }
+}

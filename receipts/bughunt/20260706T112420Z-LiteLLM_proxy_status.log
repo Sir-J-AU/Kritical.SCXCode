@@ -1,0 +1,16 @@
+[96m
+=== Kritical SCX Proxy — Status ===[39m
+  scheduled task : registered (state=Ready)
+  listener :4180 : pid 121832
+[92m  /health        : HEALTHY[39m
+  run registry   : C:\KriticalSCX\run\pids.json
+{
+  "litellm_proxy": {
+    "port": 4180,
+    "pid": 121832,
+    "exe": "C:\\KriticalSCX\\venv-litellm-test\\Scripts\\litellm.exe",
+    "started": "2026-07-05T18:48:36.9972156+10:00"
+  }
+}
+
+[93m  KILL SWITCH    : Manage-KritScxProxy.ps1 -Mode Stop   ·  emergency: C:\KriticalSCX\safety\Restore-WorkingClaude.ps1[39m

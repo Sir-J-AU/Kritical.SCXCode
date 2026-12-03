@@ -1,0 +1,14 @@
+{
+  "tool": "Install-KritScxVsCode",
+  "utc": "2026-07-03T04:42:36.6778897Z",
+  "mode": "Status",
+  "path": "Continue",
+  "results": {
+    "SCX_API_KEY_HKCU": "SET (len=39)",
+    "ANTHROPIC_BASE_URL_HKCU": "ABSENT",
+    "KRIT_SCX_MODEL_DEFAULT": "ABSENT",
+    "SecretFile": "scx-benApiKey-07022026-v001.txt",
+    "ContinueExt": "NOT-INSTALLED",
+    "ContinueConfig": "ABSENT"
+  }
+}

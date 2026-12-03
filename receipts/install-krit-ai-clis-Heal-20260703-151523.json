@@ -1,0 +1,31 @@
+{
+  "tool": "Install-KritAiCLIs",
+  "utc": "2026-07-03T05:15:23.8726104Z",
+  "mode": "Heal",
+  "only": [
+    "claude",
+    "codex",
+    "opencode"
+  ],
+  "results": {
+    "claude": {
+      "Version": "2.1.199 (Claude Code)",
+      "Status": "INSTALLED",
+      "Output": "",
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\claude.cmd"
+    },
+    "codex": {
+      "Version": "codex-cli 0.140.0",
+      "Status": "PRESENT",
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\codex.cmd"
+    },
+    "opencode": {
+      "Version": "1.17.7",
+      "Status": "PRESENT",
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\opencode.cmd"
+    },
+    "_pathHeal": {
+      "Status": "ADDED-TO-HKCU-PATH"
+    }
+  }
+}

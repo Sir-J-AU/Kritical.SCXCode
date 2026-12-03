@@ -1,0 +1,76 @@
+{
+  "wave": ".5232",
+  "utc": "20260705T135419Z",
+  "mode": "Smoke",
+  "repo": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode",
+  "pass": 9,
+  "fail": 0,
+  "warn": 0,
+  "skip_live": true,
+  "include_lens": false,
+  "findings": [
+    {
+      "status": "PASS",
+      "name": "whole-stack installer status",
+      "exit_code": 0,
+      "log": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode\\receipts\\bughunt\\20260705T135419Z-whole-stack_installer_status.log",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "SCX Codex installer status",
+      "exit_code": 0,
+      "log": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode\\receipts\\bughunt\\20260705T135419Z-SCX_Codex_installer_status.log",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "Codex pack status",
+      "exit_code": 0,
+      "log": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode\\receipts\\bughunt\\20260705T135419Z-Codex_pack_status.log",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "LiteLLM proxy status",
+      "exit_code": 0,
+      "log": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode\\receipts\\bughunt\\20260705T135419Z-LiteLLM_proxy_status.log",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "PowerShell parse gate (39 files)",
+      "exit_code": 0,
+      "log": "",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "JavaScript parse gate (26 files)",
+      "exit_code": 0,
+      "log": "",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "provider env isolation",
+      "exit_code": 0,
+      "log": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode\\receipts\\bughunt\\20260705T135419Z-provider_env_isolation.log",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "VSIX package integrity",
+      "exit_code": 0,
+      "log": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode\\receipts\\bughunt\\20260705T135419Z-VSIX_package_integrity.log",
+      "detail": ""
+    },
+    {
+      "status": "PASS",
+      "name": "regression self-test",
+      "exit_code": 0,
+      "log": "C:\\Users\\joshl\\OneDrive - Kritical Pty Ltd\\Github\\Kritical.SCXCode\\receipts\\bughunt\\20260705T135419Z-regression_self-test.log",
+      "detail": ""
+    }
+  ]
+}

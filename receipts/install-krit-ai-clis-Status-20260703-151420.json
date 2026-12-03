@@ -1,0 +1,27 @@
+{
+  "tool": "Install-KritAiCLIs",
+  "utc": "2026-07-03T05:14:20.8595710Z",
+  "mode": "Status",
+  "only": [
+    "claude",
+    "codex",
+    "opencode"
+  ],
+  "results": {
+    "claude": {
+      "Bin": null,
+      "Status": "ABSENT",
+      "Version": null
+    },
+    "codex": {
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\codex.cmd",
+      "Status": "PRESENT",
+      "Version": "codex-cli 0.140.0"
+    },
+    "opencode": {
+      "Bin": "C:\\Users\\joshl\\AppData\\Roaming\\npm\\opencode.cmd",
+      "Status": "PRESENT",
+      "Version": "1.17.7"
+    }
+  }
+}

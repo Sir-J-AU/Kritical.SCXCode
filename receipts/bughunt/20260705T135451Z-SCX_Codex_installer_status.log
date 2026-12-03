@@ -1,0 +1,10 @@
+[96m
+=== SCX Codex — Status ===[39m
+[92m  node          : present[39m
+[92m  codex         : C:\Users\joshl\AppData\Roaming\npm\codex.ps1[39m
+[92m  SCX_API_KEY   : set (HKCU)[39m
+[92m  agentic shim  : healthy :4199[39m
+[37m  kcodex on PATH: yes (C:\Users\joshl\AppData\Local\Kritical\bin\kcodex.cmd)[39m
+[37m  wrapper       : present[39m
+[90m  vanilla ~/.codex is NEVER modified by this layer (HR29).[39m
+[93m  KILL SWITCH   : Install-KriticalSCXCodex.ps1 -Mode Remove -Apply   ·  or just run vanilla 'codex' (untouched)[39m
